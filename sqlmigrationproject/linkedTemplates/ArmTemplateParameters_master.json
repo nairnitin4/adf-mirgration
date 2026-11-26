@@ -1,0 +1,72 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "sqlmigrationproject"
+		},
+		"DS_ADLS_PRAQUET_accountKey": {
+			"value": ""
+		},
+		"LS_LK_MAXX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LK_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LK_SQLTABLE_WATERMARK_password": {
+			"value": ""
+		},
+		"LS_On_Prem_SQL_SERVER_DW_password": {
+			"value": ""
+		},
+		"DS_ADLS_PRAQUET_properties_typeProperties_url": {
+			"value": "https://sqlmigrationproject.dfs.core.windows.net/"
+		},
+		"LS_LK_MAXX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-KQ6QI5Q\\NITINSQL"
+		},
+		"LS_LK_MAXX_VALUE_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_LK_MAXX_VALUE_properties_typeProperties_userName": {
+			"value": "Nitin"
+		},
+		"LS_LK_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-KQ6QI5Q\\NITINSQL"
+		},
+		"LS_LK_MAX_VALUE_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_LK_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Nitin"
+		},
+		"LS_LK_SQLTABLE_WATERMARK_properties_typeProperties_server": {
+			"value": "DESKTOP-KQ6QI5Q\\NITINSQL"
+		},
+		"LS_LK_SQLTABLE_WATERMARK_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_LK_SQLTABLE_WATERMARK_properties_typeProperties_userName": {
+			"value": "Nitin"
+		},
+		"LS_On_Prem_SQL_SERVER_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-KQ6QI5Q\\NITINSQL"
+		},
+		"LS_On_Prem_SQL_SERVER_DW_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_On_Prem_SQL_SERVER_DW_properties_typeProperties_userName": {
+			"value": "Nitin"
+		},
+		"integrationRuntime2_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/39b4a4e1-b5b3-4c38-9f3a-bfd951573e39/resourcegroups/rgdevretainproject/providers/Microsoft.DataFactory/factories/adfretaindev01/integrationruntimes/integrationRuntimeNew"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
