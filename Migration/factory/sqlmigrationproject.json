@@ -1,0 +1,16 @@
+{
+	"name": "sqlmigrationproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2980816b-8da5-4beb-95b8-bbd7c7fe16c6",
+		"tenantId": "b1d22067-8301-4fba-abc5-ec7182ac7200"
+	}
+}

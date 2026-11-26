@@ -1,0 +1,21 @@
+{
+	"name": "LS_On_Prem_SQL_SERVER_DW",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-KQ6QI5Q\\NITINSQL",
+			"database": "SQLMIGRATION",
+			"encrypt": "optional",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "Nitin",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIxNjVkOTAzMy05NjE1LTRhMzktODU3My1iZWZmMDhkMmIwMTMiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime2",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
